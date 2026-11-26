@@ -1,0 +1,37 @@
+.gitignore
+  s_8d192808886804::t_9fd390cd65343e 1-24
+.oxlintrc.json
+  s_8d192808886804::t_58c511fc8625a6 1-8
+package-lock.json
+  s_8d192808886804::t_ee9aa0ae68f14c 1-1353
+package.json
+  s_8d192808886804::t_b93e1d0856c7a7 1-23
+public/favicon.svg
+  s_8d192808886804::t_1889347fbb3f14 1
+public/icons.svg
+  s_8d192808886804::t_138cfbaa88dfec 1-24
+src/assets/react.svg
+  s_8d192808886804::t_86fd7d5426740b 1
+src/assets/vite.svg
+  s_8d192808886804::t_1829de6f7bc1f1 1
+src/main.jsx
+  s_8d192808886804::t_ffae9e84b6fcf7 1-10
+vite.config.js
+  s_8d192808886804::t_c6841652dc2ad4 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "c42947b95b0d0571f0ed063f739ed7e8c1d04498",
+  "prompts": {},
+  "sessions": {
+    "s_8d192808886804": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "91fd7a66-19b5-4856-8c6d-982d9300e06b",
+        "model": "grok-4.6"
+      },
+      "human_author": "CH Zheng <eliinjilincity@gmail.com>"
+    }
+  }
+}
