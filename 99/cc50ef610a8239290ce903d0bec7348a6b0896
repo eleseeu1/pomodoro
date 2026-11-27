@@ -1,0 +1,14 @@
+README.md
+  h_922cafc2758547 11,17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "99cc50ef610a8239290ce903d0bec7348a6b0896",
+  "prompts": {},
+  "humans": {
+    "h_922cafc2758547": {
+      "author": "CH Zheng <eliinjilincity@gmail.com>"
+    }
+  }
+}
